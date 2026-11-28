@@ -17,9 +17,9 @@ const SCRIPTS_DIR = `${PROJECT_ROOT}/assets/scripts`;
 const CONFIGURATION_FILES_DIR = `${PROJECT_ROOT}/assets/config`;
 const TEMPLATE_FOLDER = `${PROJECT_ROOT}/assets/templates`;
 
-app.use('/wishes/assets',express.static('assets'));
+app.use('/assets',express.static('assets'));
 
-app.use('/wishes/:user', (req,res,next) => {  
+app.use('/:user', (req,res,next) => {  
   const configFilePath = `${CONFIGURATION_FILES_DIR}/${req.params['user']}.config.json`;
 
   if(!config_file_exists(configFilePath)){
@@ -34,7 +34,7 @@ app.use('/wishes/:user', (req,res,next) => {
 
 });
 
-app.get('/wishes/:user', (req, res) => {
+app.get('/:user', (req, res) => {
   const configFilePath = `${CONFIGURATION_FILES_DIR}/${req.params['user']}.config.json`;
   
   if(!config_file_exists(configFilePath)){

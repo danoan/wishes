@@ -1,11 +1,11 @@
 @font-face {
   font-family: KeeponTruckin;
-  src: url(/wishes/assets/fonts/KeeponTruckin.ttf);
+  src: url(/assets/fonts/KeeponTruckin.ttf);
   font-weight: normal;
 }
 
 body {
-  background: url(/wishes/assets/images/bg.svg);
+  background: url(/assets/images/bg.svg);
   background-color: #f9ecba;
   margin: 0px;
   padding: 0px;
